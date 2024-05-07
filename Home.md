@@ -2,4 +2,9 @@
 ## 목표
 
 1. 헥사고날의 장점을 경험해보자.
+  - [1. 고민 과정](https://github.com/this-is-spear/est-delivery/wiki/1.-%EA%B3%A0%EB%AF%BC-%EA%B3%BC%EC%A0%95)
+  - [2. 객체 모델링 과정](https://github.com/this-is-spear/est-delivery/wiki/2.-%EA%B0%9D%EC%B2%B4-%EB%AA%A8%EB%8D%B8%EB%A7%81-%EA%B3%BC%EC%A0%95)
+  - [3. 데이터 모델링](https://github.com/this-is-spear/est-delivery/wiki/3.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81)
+  - [4. 유스 케이스 정리](https://github.com/this-is-spear/est-delivery/wiki/4.-%EC%9C%A0%EC%8A%A4-%EC%BC%80%EC%9D%B4%EC%8A%A4-%EC%A0%95%EB%A6%AC)
+  - [5. 첫 번째 구현 완료](https://github.com/this-is-spear/est-delivery/wiki/5.-%EC%B2%AB-%EB%B2%88%EC%A7%B8-%EA%B5%AC%ED%98%84-%EC%99%84%EB%A3%8C)
 2. 헥사고날은 변경에 유연하게 동작할 수 있을까?
