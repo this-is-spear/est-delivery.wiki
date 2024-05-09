@@ -13,5 +13,5 @@
   - [🛠️ 8. 쿠폰을 잘못 발급해서 일부 쿠폰은 바로 소멸시키고 새로운 쿠폰으로 교체한다.](https://github.com/this-is-spear/est-delivery/wiki/%F0%9F%9B%A0%EF%B8%8F-8.-%EC%BF%A0%ED%8F%B0%EC%9D%84-%EC%9E%98%EB%AA%BB-%EB%B0%9C%EA%B8%89%ED%95%B4%EC%84%9C-%EC%9D%BC%EB%B6%80-%EC%BF%A0%ED%8F%B0%EC%9D%80-%EB%B0%94%EB%A1%9C-%EC%86%8C%EB%A9%B8%EC%8B%9C%ED%82%A4%EA%B3%A0-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%BF%A0%ED%8F%B0%EC%9C%BC%EB%A1%9C-%EA%B5%90%EC%B2%B4%ED%95%9C%EB%8B%A4.)
   - [🛠️ 9. 전화번호를 입력해 쿠폰을 나눠준다.](https://github.com/this-is-spear/est-delivery/wiki/%F0%9F%9B%A0%EF%B8%8F-9.-%EC%A0%84%ED%99%94%EB%B2%88%ED%98%B8%EB%A5%BC-%EC%9E%85%EB%A0%A5%ED%95%B4-%EC%BF%A0%ED%8F%B0%EC%9D%84-%EB%82%98%EB%88%A0%EC%A4%80%EB%8B%A4.)
 3. 서비스를 운영한다는 생각으로 이런 고민을 했다.
-  - [🛠️ 부록. 필요한 쿠폰을 추천해주자](https://github.com/this-is-spear/est-delivery/wiki/%F0%9F%9B%A0%EF%B8%8F-%EB%B6%80%EB%A1%9D)-%ED%95%84%EC%9A%94%ED%95%9C-%EC%BF%A0%ED%8F%B0%EC%9D%84-%EC%B6%94%EC%B2%9C%ED%95%B4%EC%A3%BC%EC%9E%90)
+  - [🛠️ 부록. 필요한 쿠폰을 추천해주자](https://github.com/this-is-spear/est-delivery/wiki/%F0%9F%9B%A0%EF%B8%8F-%EB%B6%80%EB%A1%9D-%ED%95%84%EC%9A%94%ED%95%9C-%EC%BF%A0%ED%8F%B0%EC%9D%84-%EC%B6%94%EC%B2%9C%ED%95%B4%EC%A3%BC%EC%9E%90)
 
