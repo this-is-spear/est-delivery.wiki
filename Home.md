@@ -6,7 +6,7 @@
   - [2. 객체 모델링 과정](https://github.com/this-is-spear/est-delivery/wiki/2.-%EA%B0%9D%EC%B2%B4-%EB%AA%A8%EB%8D%B8%EB%A7%81-%EA%B3%BC%EC%A0%95)
   - [3. 데이터 모델링](https://github.com/this-is-spear/est-delivery/wiki/3.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81)
   - [4. 유스 케이스 정리](https://github.com/this-is-spear/est-delivery/wiki/4.-%EC%9C%A0%EC%8A%A4-%EC%BC%80%EC%9D%B4%EC%8A%A4-%EC%A0%95%EB%A6%AC)
-  - [5. 첫 번째 구현 완료](https://github.com/this-is-spear/est-delivery/wiki/5.-%EC%B2%AB-%EB%B2%88%EC%A7%B8-%EA%B5%AC%ED%98%84-%EC%99%84%EB%A3%8C)
+  - [5. 첫 번째 구현 완료 및 회고](https://github.com/this-is-spear/est-delivery/wiki/5.-%EC%B2%AB-%EB%B2%88%EC%A7%B8-%EA%B5%AC%ED%98%84-%EC%99%84%EB%A3%8C-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
 2. 헥사고날은 변경에 유연하게 동작할 수 있을까?
   - [6. 갑자기 회원 자신이 가진 쿠폰을 주변에게 나눠주고 싶어진다면?](https://github.com/this-is-spear/est-delivery/wiki/6.-%EA%B0%91%EC%9E%90%EA%B8%B0-%ED%9A%8C%EC%9B%90-%EC%9E%90%EC%8B%A0%EC%9D%B4-%EA%B0%80%EC%A7%84-%EC%BF%A0%ED%8F%B0%EC%9D%84-%EC%A3%BC%EB%B3%80%EC%97%90%EA%B2%8C-%EB%82%98%EB%88%A0%EC%A3%BC%EA%B3%A0-%EC%8B%B6%EC%96%B4%EC%A7%84%EB%8B%A4%EB%A9%B4%3F)
     - [6-5. 전화번호를 입력해 쿠폰을 나눠준다.](https://github.com/this-is-spear/est-delivery/wiki/6%E2%80%905.-%EC%A0%84%ED%99%94%EB%B2%88%ED%98%B8%EB%A5%BC-%EC%9E%85%EB%A0%A5%ED%95%B4-%EC%BF%A0%ED%8F%B0%EC%9D%84-%EB%82%98%EB%88%A0%EC%A4%80%EB%8B%A4.)
